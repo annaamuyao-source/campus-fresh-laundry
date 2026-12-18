@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Campus Fresh Laundry services and send a booking enquiry.">
+  <title>Campus Fresh Laundry | Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Campus<span>Fresh</span></a>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="services.html">Services & Booking</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">WHAT WE OFFER</p>
+      <h1>Our services</h1>
+      <p>Choose the service that works best for you. Prices below are sample student-friendly rates.</p>
+    </section>
+
+    <section class="section services-section">
+      <div class="service-grid">
+        <article class="service-card"><div class="service-symbol">洗</div><h2>Wash & Fold</h2><p>Everyday clothes washed, dried and neatly folded.</p><p class="price">From GH₵30 <span>/ load</span></p></article>
+        <article class="service-card"><div class="service-symbol">✧</div><h2>Wash & Iron</h2><p>Clean clothes pressed and ready to wear.</p><p class="price">From GH₵40 <span>/ load</span></p></article>
+        <article class="service-card"><div class="service-symbol">▤</div><h2>Bedding</h2><p>Fresh washing for bedsheets and pillowcases.</p><p class="price">From GH₵25 <span>/ set</span></p></article>
+      </div>
+      <p class="notice">Note: These are example prices for this student project. Confirm actual prices and collection arrangements with the business owner before using this as a real service.</p>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-info">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Send a booking enquiry</h2>
+        <p>Fill in the form and we'll display your enquiry details. This demo does not send information to a real business.</p>
+        <div class="contact-line"><span>📍</span> Around KNUST, Kumasi</div>
+        <div class="contact-line"><span>✉</span> campusfresh@example.com (sample)</div>
+      </div>
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Your full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Ama Mensah" required>
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 024 000 0000" required>
+          <small class="error" id="phoneError"></small>
+        </div>
+        <div class="form-group">
+          <label for="service">Choose a service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Wash & Fold</option>
+            <option>Wash & Iron</option>
+            <option>Bedding</option>
+          </select>
+          <small class="error" id="serviceError"></small>
+        </div>
+        <div class="form-group">
+          <label for="details">Extra details (optional)</label>
+          <textarea id="details" name="details" rows="3" placeholder="Anything we should know?"></textarea>
+        </div>
+        <button class="button submit-button" type="submit">Submit enquiry</button>
+        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo footer-logo" href="index.html">Campus<span>Fresh</span></a>
+    <p>Serving students around KNUST, Kumasi.</p>
+    <p class="small">© 2026 Campus Fresh Laundry. Student capstone demonstration.</p>
+  </footer>
+</body>
+</html>
